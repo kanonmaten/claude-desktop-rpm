@@ -17,13 +17,13 @@
 # (dists/stable/main/binary-amd64/Packages, field "SHA256:"). Bumped in
 # lockstep with Version by scripts/bump-version.sh. Verified in %%prep so a
 # changed-out-from-under-us payload fails the build instead of shipping.
-%global deb_sha256 de426079f44620487d159b368d3129ebd6bd88d9756ef9dceb4104896dbbb8f4
+%global deb_sha256 41a377c18e6e53ce02b7f7b7a2533f150c15613cb59b7a960bda9f839a8628ac
 
 # Prebuilt Electron payload: nothing to debug, nothing to compile.
 %global debug_package %{nil}
 
 Name:           claude-desktop
-Version:        18.57950.2
+Version:        19.9903.0
 # OBS supplies the real release; 0 is the openSUSE convention.
 Release:        0
 Summary:        Desktop application for Claude (Chat, Cowork, Code)
@@ -200,6 +200,9 @@ chmod 0755 "$APP/chrome-sandbox"
 %{_datadir}/dbus-1/services/com.anthropic.Claude.SearchProvider.service
 
 %changelog
+* Fri Dec 11 2026 kanonmaten <86723077+kanonmaten@users.noreply.github.com> - 19.9903.0-0
+- Update to upstream 19.9903.0
+
 * Thu Dec 10 2026 kanonmaten <86723077+kanonmaten@users.noreply.github.com> - 18.57950.2-0
 - Update to upstream 18.57950.2
 
